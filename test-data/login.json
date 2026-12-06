@@ -1,0 +1,14 @@
+[
+  {
+    "name": "valid login",
+    "email": "customer2@practicesoftwaretesting.com",
+    "password": "welcome01",
+    "expectedResult": "success"
+  },
+  {
+    "name": "invalid login",
+    "email": "wrong-user-123@practicesoftwaretesting.com",
+    "password": "wrongpassword",
+    "expectedResult": "failure"
+  }
+]
